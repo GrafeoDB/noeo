@@ -1,0 +1,47 @@
+# Everything that touches a thought. prove.ts shows that these rules stop the build when somebody breaks them.
+[workspace]
+resolver = "3"
+members = ["noeo-*"]
+
+[workspace.package]
+version = "0.0.0"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+
+[workspace.dependencies]
+noeo-model = { path = "noeo-model", version = "0.0.0" }
+noeo-rules = { path = "noeo-rules", version = "0.0.0" }
+# Without a query language, so no text can ever become a query
+grafeo = { version = "=0.6.3", default-features = false, features = ["wal", "grafeo-file", "encryption"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "deny"
+unreachable_pub = "deny"
+unused = { level = "deny", priority = -1 }
+let_underscore_drop = "deny"
+
+[workspace.lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "deny", priority = -1 }
+# Nothing may end the program, also not on input made to do so. Forbid: an #[allow] can't switch these off.
+unwrap_used = "forbid"
+expect_used = "forbid"
+panic = "forbid"
+todo = "forbid"
+unimplemented = "forbid"
+indexing_slicing = "forbid"
+string_slice = "forbid"
+arithmetic_side_effects = "deny"
+as_conversions = "deny"
+# Files, network, programs and the environment: see clippy.toml
+disallowed_methods = "deny"
+disallowed_types = "deny"
+# Nothing leaks by accident
+print_stdout = "forbid"
+print_stderr = "forbid"
+dbg_macro = "forbid"
+mem_forget = "forbid"
+allow_attributes_without_reason = "deny"
+allow_attributes = "deny"

@@ -1,0 +1,46 @@
+name: core
+
+on:
+  push:
+    branches: [main]
+    paths: [core/**, .github/workflows/core.yml]
+  pull_request:
+    paths: [core/**, .github/workflows/core.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+        working-directory: core
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Rust
+        run: rustup toolchain install 1.100.1 --profile minimal --component clippy,rustfmt && rustup default 1.100.1
+      - name: cargo-deny
+        env:
+          VERSION: 0.19.0
+          SHA256: 413f0e2ce780d0d14ba8e9339f9fb033419a8a971ec7714faec518e4a664bdb0
+        run: |
+          name="cargo-deny-$VERSION-x86_64-pc-windows-msvc"
+          curl -sSfL -o deny.tar.gz "https://github.com/EmbarkStudios/cargo-deny/releases/download/$VERSION/$name.tar.gz"
+          echo "$SHA256  deny.tar.gz" | sha256sum -c -
+          tar -xzf deny.tar.gz -C ~/.cargo/bin --strip-components=1 "$name/cargo-deny.exe"
+          rm deny.tar.gz
+      - run: cargo fmt --check
+      - run: cargo clippy --locked --all-targets -- -D warnings
+      - run: cargo test --locked
+      - run: cargo deny --locked check
+      - name: Every rule stops the build
+        run: npm ci && npm run check

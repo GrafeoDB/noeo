@@ -1,0 +1,36 @@
+[graph]
+targets = ["x86_64-pc-windows-msvc"]
+
+[bans]
+multiple-versions = "allow" # deny once Grafeo has lost its duplicates
+wildcards = "deny"
+allow-wildcard-paths = true
+# The layers: who may use what. Anyone else who tries stops the build.
+deny = [
+  { crate = "grafeo", wrappers = ["noeo-store"], reason = "one gate: only the store opens the graph" },
+  { crate = "noeo-windows", wrappers = ["noeo-vault"], reason = "only programs talk to Windows, never a library" },
+  { crate = "noeo-store", wrappers = ["noeo-vault"], reason = "only the vault holds the store" },
+  { crate = "noeo-rules", wrappers = ["noeo-store"], reason = "rules sit below the store" },
+  { crate = "tauri", reason = "the window has its own workspace and lock file" },
+  { crate = "tokio", reason = "the vault has no need for it" },
+  { crate = "openssl-sys", reason = "Windows does the encrypted connections" },
+]
+
+[bans.build]
+# Only these may run code while building. A newcomer stops the build: that is how the attack of August 2026 worked.
+allow-build-scripts = [
+  "cpufeatures", "crc32fast", "crossbeam-utils", "getrandom", "grafeo-engine", "parking_lot_core", "proc-macro2",
+  "quote", "serde", "serde_core", "serde_json", "thiserror", "winapi", "zmij",
+]
+
+[licenses]
+allow = ["Apache-2.0", "MIT", "Unicode-3.0", "Zlib", "Unlicense"]
+private = { ignore = true }
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+
+[advisories]
+# Every other warning, also about a library that is no longer maintained, stops the build.
+ignore = [{ id = "RUSTSEC-2025-0141", reason = "bincode comes with Grafeo: no known hole, only no longer maintained" }]
