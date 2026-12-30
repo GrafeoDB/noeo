@@ -1,0 +1,93 @@
+why did we pick not needing internet|h1
+large touch targets for cold hands|h5
+what happens after losing the connection|h8,h9
+sponsor wants proof|h10
+hard to see the display outside in bright light|h12
+plants nearly froze|g2
+watering went wrong over the weekend|g4
+feedback loop by accident|g3
+the reading group picked too long a novel|c2,c1
+someone who hated the ending of a book|c3
+stay in touch with family|p2
+help a friend with moving boxes|p4
+my father is getting old|p7
+relative who hides his concerns|p6
+simplest explanation first|l1,d1
+assume stupidity rather than malice|l2
+understand a rule before removing it|l3
+a model is a simplification of reality|l4
+birds that never land|l7
+throwing good money after bad|l11
+nobody is looking at you as much as you think|l13
+animal intelligence|l14,l15
+untranslatable words|l6,l18,t2
+savings that grow slowly|l20
+how insects communicate|l15
+outdated data caused the problem|d1
+naming things in code|d2
+don't release before the weekend|d5
+a check that proves nothing|d6
+speeding up queries|d9
+risk of relying on someone else's package|d11
+did we ever try recovering the data|d12
+my very first piece of software|d4
+tiny restaurant in Japan|t1
+stranded overnight at the harbour|t4
+pitch black underground|t8
+what to take on a trip|t7
+travelling by rail while sleeping|t3
+dough recipe|k1
+prevent eggplant from getting greasy|k3
+bitter fried cloves|k6
+fermented cabbage|k8
+childhood memory of cooking|f1
+repairing electronics with my father|f2
+funeral for a pet|f4
+ice skating as a kid|f7
+sharing a bedroom with a sibling|f8
+nightmare about public speaking|r6
+dream about a building that keeps growing|r1,r5
+felt empty after finishing the project|y1
+could not fall asleep|y10,b3
+avoided the real conversation|y3
+new position at work|y9
+overcommitted|y6
+alcohol ruins my night|b3
+joint pain|b2,b6
+calming down when nervous|b7
+hay fever|b10
+caffeine withdrawal|b5
+exercise is hard at the start|b1
+which contractor did we choose|o1
+water coming in through the ceiling|o5
+heating system sounds strange|o2
+rodents in the house|o7
+who can let me in if I lock myself out|o4
+impulse purchases|m1
+house loan needs renewing|m5
+someone owes me money|m6
+too many monthly payments|m3
+electricity is getting expensive|m2
+recipes for exhausted people|i2
+saving energy on lighting at night|i3
+get to the point when writing|w1
+people keep their objections to themselves|w3
+we do things out of habit|w5,l3
+hiring mistake|w9
+how I spend my time says who I am|w10
+fish finding their way back|s3
+why young people get up so late|s4
+feeling alone|s2
+watching something fall into a singularity|s1
+bulbs for spring|n1
+wild animal near the house|n5,n2
+tree fell down|n6
+calm water|n3
+memories are rosier than reality|q8,l12
+just start, perfection can wait|q9,b1
+comfortable without talking|q10
+travel documents|x2
+stop paying for sports membership|x6
+birthday gift for children|x5
+bicycle repair|x3
+cat needs a doctor|x7

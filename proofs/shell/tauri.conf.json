@@ -1,0 +1,8 @@
+{
+  "productName": "noeo proof",
+  "version": "0.0.0",
+  "identifier": "dev.noeo.proof",
+  "build": { "frontendDist": "dist" },
+  "app": { "withGlobalTauri": true, "windows": [], "security": { "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost" } },
+  "bundle": { "active": false, "icon": ["icons/icon.ico"] }
+}

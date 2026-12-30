@@ -1,0 +1,6 @@
+[workspace]
+resolver = "3"
+members = ["hello", "locks", "memory", "shell", "waiting", "window"]
+
+[profile.release]
+debug = false

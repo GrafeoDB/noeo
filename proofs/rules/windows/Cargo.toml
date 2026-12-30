@@ -1,0 +1,17 @@
+[package]
+name = "noeo-windows"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+# The one place where unsafe is allowed, so it can not take over the shared rules. Each block says why it is safe.
+[lints.rust]
+unsafe_op_in_unsafe_fn = "forbid"
+missing_docs = "deny"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+undocumented_unsafe_blocks = "forbid"
+multiple_unsafe_ops_per_block = "deny"
+unwrap_used = "forbid"

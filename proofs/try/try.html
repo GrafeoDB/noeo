@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>noeo, try finding and speaking</title>
+<link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/tokens.css">
+<style>
+@font-face { font-family: "Instrument Sans"; src: url(/font.woff2); font-weight: 400 700; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--background); color: var(--foreground); font: 17px/1.5 var(--font-body); }
+main { max-width: 900px; grid-template-columns: minmax(0, 1fr); margin: 0 auto; padding: 12vh 24px 48px; display: grid; gap: 28px; }
+h1 { font-size: 30px; font-weight: 600; letter-spacing: -.01em; } h2 { font-size: 17px; font-weight: 600; margin-bottom: 10px; }
+p, small { color: var(--muted-foreground); } small { font-size: 14px; }
+form { display: flex; gap: 8px; }
+input { flex: 1; min-width: 0; height: 52px; padding: 0 16px; font: inherit; font-size: 18px; color: inherit; background: var(--card); border: 1px solid var(--input); border-radius: var(--radius-control); }
+button { height: 52px; padding: 0 18px; font: inherit; color: inherit; background: var(--accent); border: 1px solid var(--border-strong); border-radius: var(--radius-control); cursor: pointer; }
+button[aria-pressed="true"] { background: var(--primary); color: var(--primary-foreground); border-color: var(--primary); }
+:focus-visible { outline: var(--focus-width) solid var(--ring); outline-offset: var(--focus-offset); }
+.found { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; } @media (max-width: 700px) { .found { grid-template-columns: 1fr; } }
+ol { list-style: none; padding: 0; } li { padding: 10px 0; border-top: 1px solid var(--border); }
+</style>
+<main>
+  <div><h1>What are you looking for?</h1><p>Ask in your own words, or say it. These are made-up thoughts, so add a few of your own at the bottom.</p></div>
+  <form id="ask"><input id="q" aria-label="What are you looking for?" autocomplete="off" autofocus placeholder="a pet from next door"><button type="button" id="talk" aria-pressed="false">Speak</button><button>Find</button></form>
+  <small id="state" role="status">Speak starts listening, and the same button stops it.</small>
+  <div class="found" id="found" hidden><section><h2>By meaning</h2><ol id="meaning"></ol></section><section><h2>Only by word</h2><ol id="word"></ol></section></div>
+  <form id="add"><input id="t" aria-label="Add a thought" autocomplete="off" placeholder="Add a thought of your own"><button>Add</button></form>
+</main>
+<script>
+const $ = (id) => document.getElementById(id), say = (s) => { $("state").textContent = s; };
+async function post(to, body) { const r = await fetch(to, { method: "POST", body }); if (!r.ok) throw new Error("That didn't work. Try again."); return r.json(); }
+async function find() {
+  if (!$("q").value.trim()) return;
+  const r = await post("/find", $("q").value); $("found").hidden = false;
+  for (const k of ["meaning", "word"]) $(k).replaceChildren(...(r[k].length ? r[k] : ["Nothing with these words."]).map((s) => Object.assign(document.createElement("li"), { textContent: s })));
+  return r.ms;
+}
+$("ask").onsubmit = (e) => { e.preventDefault(); find().then((ms) => ms != null && say(`Found in ${ms} ms.`), (x) => say(x.message)); };
+$("add").onsubmit = async (e) => { e.preventDefault(); if (!$("t").value.trim()) return; try { const r = await post("/add", $("t").value); $("t").value = ""; say(`Added. There are ${r.count} thoughts now, until this page's program stops.`); } catch (x) { say(x.message); } };
+let stop = null;
+$("talk").onclick = async () => {
+  if (stop) return stop();
+  try {
+    const mic = await navigator.mediaDevices.getUserMedia({ audio: true }), sound = new AudioContext({ sampleRate: 16000 }), parts = [];
+    await sound.audioWorklet.addModule(URL.createObjectURL(new Blob(["registerProcessor('tap', class extends AudioWorkletProcessor { process([i]) { if (i[0]) this.port.postMessage(i[0].slice()); return true; } })"], { type: "text/javascript" })));
+    const tap = new AudioWorkletNode(sound, "tap", { channelCount: 1, channelCountMode: "explicit" }); tap.port.onmessage = (e) => parts.push(e.data); sound.createMediaStreamSource(mic).connect(tap);
+    $("talk").setAttribute("aria-pressed", "true"); $("talk").textContent = "Stop"; say("Listening.");
+    stop = async () => {
+      stop = null; mic.getTracks().forEach((t) => t.stop()); await sound.close(); $("talk").setAttribute("aria-pressed", "false"); $("talk").textContent = "Speak"; say("Writing it down.");
+      try { const r = await post("/speech", new Blob(parts)); $("q").value = r.text; if (!r.text) return say("I heard nothing. Try again."); await find(); say(`${r.seconds} seconds of speech, written down in ${r.ms} ms.`); } catch (x) { say(x.message); }
+    };
+  } catch { say("noeo can't use the microphone. Allow it in the browser's address bar."); }
+};
+</script>
+</html>

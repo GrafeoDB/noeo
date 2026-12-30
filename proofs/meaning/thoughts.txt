@@ -1,0 +1,183 @@
+h1|We decided the app works offline first, because the quay has no signal
+h2|We chose one map for everybody instead of one per role
+h3|First meeting on the quay, in the rain
+h4|Demo for the skippers. They used it with gloves on
+h5|Buttons need to be twice as big: everybody wears gloves
+h6|Nothing may be lost when the budget is cut after summer
+h7|What if the tide itself is the timeline of the app?
+h8|The map loads twice when the signal comes back
+h9|Keep the last three maps on the phone, older ones are fetched again
+h10|Bram wants to see numbers before he signs anything
+h11|The skippers don't read manuals, they ask each other on the radio
+h12|Dark screens are unreadable on deck in full sun
+g1|I chose soil sensors over a camera: cheaper, and they work at night
+g2|The alarm woke me at two degrees. The tomatoes made it
+g3|The window opens, it cools down, the window closes. I built a loop without meaning to
+g4|The pump ran all weekend because one sensor was lying on the floor
+g5|Basil dies the moment you stop looking at it
+g6|Rainwater tank is full again, enough for three dry weeks
+g7|Ask Iris to look at the wiring before winter
+c1|Everybody brings one page, not one book
+c2|Next month we read something short. The last one nearly ended the club
+c3|Noor cried at the last chapter and then said she hated it
+p1|Mila asks one question in a review and the whole design changes
+p2|Call Noor more often. It takes ten minutes and makes the week
+p3|Bram is always early, so the real meeting is the ten minutes before
+p4|Iris moves house in May and needs people who can carry
+p5|Tessa tests like a child: she presses everything twice
+p6|My brother never says he is worried, he asks about the car
+p7|Dad's hands shake now when he pours the coffee
+p8|Lunch with an old colleague. We only talked about who had left
+p9|The neighbour feeds our cat even when we are home
+l1|Occam's razor: when two explanations fit, start with the one that assumes least
+l2|Hanlon's razor: don't blame on bad intent what carelessness explains
+l3|Chesterton's fence: find out why it is there before you take it away
+l4|The map is not the territory. True for every data model as well
+l5|A book about leverage points: the smallest change in the right place
+l6|Saudade: missing something and being glad that you can
+l7|Swifts sleep while they fly. They can stay up for months
+l8|The laurel forest up here is older than the ice ages. It smells like rain that hasn't fallen yet
+l9|Tides are predictable and still surprise people every day
+l10|Memory palaces work because place is older than language
+l11|Sunk cost: the money is gone either way, so only look ahead
+l12|You remember the peak and the end of a holiday, not the average
+l13|People overrate how much others notice them
+l14|An octopus has most of its neurons in its arms
+l15|Bees tell each other where the flowers are by dancing
+l16|Trees in a city cool a street by several degrees
+l17|The word 'robot' comes from a Czech play about workers
+l18|Gezellig has no English word, and explaining it ruins it
+l19|Learning the subjunctive by complaining: Spanish makes wishes grammatical
+l20|Compound interest is boring for ten years and then it isn't
+d1|The bug was a stale cache again. Check the boring cause first
+d2|If a function is hard to name it does two things
+d3|Good talk: make wrong states impossible to write down
+d4|My first program printed my name forever, and I didn't know how to stop it
+d5|Never deploy on a Friday afternoon. I did, and I spent Saturday undoing it
+d6|The test was green because it tested nothing
+d7|Write the error message for the person who reads it at three in the morning
+d8|Two clocks on two servers never agree, so don't sort by time alone
+d9|A database index made the search four hundred times faster. One line
+d10|Deleting code felt better than writing it today
+d11|The library we depend on is maintained by one tired person
+d12|Backups you never restored are only a hope
+t1|Eight seats, one cook, no menu. Best meal of the trip
+t2|Ma: the pause between things is part of the thing
+t3|Night trains make the distance feel honest
+t4|Missed the last ferry and slept on the bench. Woke up to dolphins
+t5|The hotel had a view of a wall, and we laughed about it for days
+t6|In Lisbon the tram is a tourist and the tourists are commuters
+t7|Pack half the clothes and twice the socks
+t8|The guide switched off his lamp in the cave. I had never seen real darkness
+t9|Border guard asked why I travel alone. I didn't have an answer
+t10|Everest base camp is mostly people waiting
+k1|Bread: 75% water, fold it three times, then leave it alone
+k2|Order the second pastel de nata together with the first
+k3|Salt the aubergine first, otherwise it drinks all the oil
+k4|Grandma's soup needs a whole day and nobody in the kitchen
+k5|Coffee tastes sour when the water isn't hot enough
+k6|Burnt the garlic again. Low heat, and start it cold
+k7|The best tomatoes are ugly
+k8|Kimchi in week three is perfect, week five is a weapon
+f1|Grandma let me stir the pancake batter and called me the chef
+f2|Dad fixing the radio on the kitchen table, and me holding the torch
+f3|The smell of the garage is still my grandfather
+f4|We buried the hamster with full honours and a paper flag
+f5|Learned to swim by being thrown off the jetty by my uncle
+f6|Mum sang in the car, always half a line behind the radio
+f7|The summer the canal froze we skated to school
+f8|My sister and I shared a room and drew a chalk line through it
+r1|A staircase in my old school that kept adding floors. I wasn't afraid, only late
+r2|A library where the books were filed by the weather on the day you read them
+r3|I could fly but only a hand above the ground
+r4|All my teeth were piano keys and someone was tuning them
+r5|The house had a room we had never noticed, full of clocks
+r6|I had to give a speech in a language I had forgotten
+y1|Shipped it. Proud for an hour, then only saw what was missing
+y2|Did nothing all day and it was exactly right
+y3|Argued about something small because I didn't want to talk about something big
+y4|The whole office went quiet when the news came in
+y5|Walked home the long way and solved it without trying
+y6|Said yes to too many things this week
+y7|First snow. Everybody was ten years old for an hour
+y8|I waited for her to call and pretended I was reading
+y9|Got the job. I told the dog first
+y10|Couldn't sleep, so I cleaned the oven at four
+b1|Running only feels bad for the first ten minutes. So does starting anything
+b2|Knee hurts after stairs but not after cycling
+b3|Two glasses of wine and I wake up at three, every time
+b4|The dentist says I grind at night
+b5|Headache every Sunday. Probably the coffee I skip on weekends
+b6|Physio: ten squats a day, slowly, and no pain means it works
+b7|Started breathing out longer than in before meetings. It helps
+b8|Blood pressure is fine again, she said to keep walking
+b9|I eat badly when I work from home
+b10|Pollen is terrible this week, take the tablets before going out
+o1|We go with the second roof quote: dearer, but they answer the phone
+o2|The boiler makes a noise like a kettle, somebody should look at it
+o3|Paint the hallway before the new floor goes in, not after
+o4|Spare key is with the neighbours at number twelve
+o5|The attic leaks only when the wind is from the west
+o6|Solar panels gave more in April than in July
+o7|Mice behind the washing machine
+o8|The wifi doesn't reach the shed, so that is where I read now
+m1|Wait a month before buying anything that costs more than a train ticket to Lisbon
+m2|The energy bill went up a third, look for another supplier before March
+m3|We spend more on subscriptions than on food for the cat
+m4|Put the tax money apart the same day it comes in
+m5|Mortgage rate ends next autumn, call the bank in spring
+m6|Lent Tom two hundred, he won't bring it up himself
+i1|An app that only asks one question a day
+i2|A cookbook sorted by how tired you are
+i3|Street lamps that dim when nobody is there
+i4|A board game about running a harbour
+i5|Sell the extra vegetables in an honesty box by the road
+i6|A podcast where people read their old diary
+i7|Benches with a story from someone who sat there
+i8|What if meetings had to be standing in cold water?
+w1|Say what you want in the first sentence of the mail
+w2|He interrupts everybody, but writes it all down afterwards
+w3|Nobody disagreed in the meeting, everybody did in the corridor
+w4|A deadline without a reason is only pressure
+w5|New colleague asked why we do it this way. Nobody knew
+w6|I give better feedback after a walk
+w7|The client bought the presentation, not the product
+w8|Interview: she turned the question around and got the job
+w9|We hired for speed and now nobody checks anything
+w10|My calendar shows what I value, and it isn't pretty
+s1|The lecture on black holes: time stops for the one watching, not for the one falling
+s2|Podcast about loneliness: it is hunger, not weakness
+s3|Documentary on salmon: they smell their way home
+s4|Article: teenagers don't sleep late because they are lazy, their clock moves
+s5|Talk on cities: build for the slowest walker
+s6|A song that is only one chord and still goes somewhere
+s7|Film about two brothers and a boat. Nobody says sorry, and you still know
+s8|The museum lets you touch one painting. Everybody touches the frame
+s9|Interview with a clockmaker: precision is a kind of kindness
+s10|Exhibition of letters that never arrived
+n1|Plant the tulips in November, deeper than you think
+n2|A heron stood in the ditch like it was paying rent
+n3|The sea was flat like a table and everybody whispered
+n4|Mushrooms everywhere after the rain, didn't dare to pick one
+n5|Fox in the garden at six, looked at me as if I was the visitor
+n6|The storm took the old beech. The light in the kitchen is different now
+n7|Counted eleven kinds of green on the way up
+n8|Ice on the inside of the tent
+q1|Do I want this, or do I want to have done it?
+q2|Being on time is a way of saying you matter
+q3|I am more afraid of being boring than of being wrong
+q4|Freedom is having fewer opinions about other people
+q5|You can't think your way out of being tired
+q6|Every collection is a letter to someone
+q7|Courage looks like stubbornness until it works
+q8|Nostalgia edits. The summers were also rainy
+q9|Doing it badly beats planning it well
+q10|Silence between friends is a kind of furniture
+x1|Password hints are never as clever as you remember
+x2|The passport expires in June, renew it before the trip
+x3|Bike is at the shop until Thursday, the back wheel again
+x4|Return the library books, two are late already
+x5|Buy a present for the twins, they turn six on Saturday
+x6|Cancel the gym, I haven't been since February
+x7|Vet appointment for the cat, bring the vaccination booklet
+x8|Ask about the parking permit at the town hall

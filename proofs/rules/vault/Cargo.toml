@@ -1,0 +1,13 @@
+[package]
+name = "noeo-vault"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+noeo-store.workspace = true
+noeo-windows.workspace = true

@@ -1,0 +1,12 @@
+[package]
+name = "waiting"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+getrandom = "0.4"
+grafeo = { version = "0.6.4", default-features = false, features = ["gql", "ai", "regex", "wal", "grafeo-file", "parallel", "encryption"] }
+hpke = { version = "0.15.3", default-features = false, features = ["aes", "getrandom", "x25519"] }
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_System_Diagnostics_Debug", "Win32_System_Memory", "Win32_System_Threading"] }
+zeroize = "1"

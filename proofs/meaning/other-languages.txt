@@ -1,0 +1,48 @@
+nl|waarom kozen we voor werken zonder internet|h1
+nl|planten bijna bevroren|g2
+nl|mijn vader wordt oud|p7
+nl|eenvoudigste verklaring eerst|l1,d1
+nl|niet uitrollen voor het weekend|d5
+nl|recept voor brooddeeg|k1
+nl|begrafenis van een huisdier|f4
+nl|hooikoorts|b10
+nl|lekkage in het plafond|o5
+nl|ik krijg nog geld van iemand|m6
+nl|muizen in huis|o7
+nl|waarom jongeren zo laat opstaan|s4
+fr|pourquoi fonctionner sans internet|h1
+fr|les plantes ont failli geler|g2
+fr|mon père vieillit|p7
+fr|l'explication la plus simple d'abord|l1,d1
+fr|ne pas déployer avant le week-end|d5
+fr|recette de pâte à pain|k1
+fr|enterrement d'un animal|f4
+fr|rhume des foins|b10
+fr|de l'eau coule du plafond|o5
+fr|quelqu'un me doit de l'argent|m6
+fr|des souris dans la maison|o7
+fr|pourquoi les jeunes se lèvent si tard|s4
+de|warum arbeiten wir ohne Internet|h1
+de|Pflanzen wären fast erfroren|g2
+de|mein Vater wird alt|p7
+de|die einfachste Erklärung zuerst|l1,d1
+de|nicht vor dem Wochenende veröffentlichen|d5
+de|Rezept für Brotteig|k1
+de|Beerdigung eines Haustiers|f4
+de|Heuschnupfen|b10
+de|Wasser kommt durch die Decke|o5
+de|jemand schuldet mir Geld|m6
+de|Mäuse im Haus|o7
+de|warum junge Leute so spät aufstehen|s4
+es|por qué funciona sin internet|h1
+es|las plantas casi se congelan|g2
+es|mi padre se hace mayor|p7
+es|primero la explicación más sencilla|l1,d1
+es|no publicar antes del fin de semana|d5
+es|receta de masa de pan|k1
+es|funeral de una mascota|f4
+es|alergia al polen|b10
+es|entra agua por el techo|o5
+es|alguien me debe dinero|m6
+es|ratones en casa|o7
+es|por qué los jóvenes se levantan tan tarde|s4

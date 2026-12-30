@@ -1,0 +1,9 @@
+[package]
+name = "memory"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+grafeo = { version = "0.6.4", default-features = false, features = ["gql", "ai", "regex", "wal", "grafeo-file", "parallel", "encryption"] }
+memory-stats = "1"

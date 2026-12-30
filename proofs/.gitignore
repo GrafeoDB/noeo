@@ -1,0 +1,8 @@
+target/
+data/
+results/
+*.grafeo*
+shell/dist/
+shell/gen/
+*.log
+window/gen/
