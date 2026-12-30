@@ -2,6 +2,7 @@
 disallowed-methods = [
   { path = "std::process::Command::new", reason = "only the vault starts programs, through noeo-windows" },
   { path = "std::env::var", reason = "settings come from the graph, never from outside" },
+  { path = "std::env::var_os", reason = "settings come from the graph, never from outside" },
   { path = "std::fs::read", reason = "only noeo-store touches files" },
   { path = "std::fs::write", reason = "only noeo-store touches files" },
   { path = "std::fs::File::open", reason = "only noeo-store touches files" },

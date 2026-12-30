@@ -1,4 +1,11 @@
 //! What noeo knows: words only, no files, no network, no other crate.
+//!
+//! What can hold the owner's words has no `Debug`, so it can't end up in a log or an error by accident.
+mod shape;
+mod thing;
+
+pub use shape::{Branch, Kind, LinkType, Meaning, Share};
+pub use thing::{Author, Exact, Id, Link, Moment, Place, Stamp, Thing};
 
 /// A thought as it lies in the store. Nobody has checked yet who may see it, and it has no way to its words.
 pub struct Sealed {
@@ -42,5 +49,13 @@ mod tests {
             Sealed::new("a plan".into(), true).unseal().unwrap().text(),
             "a plan"
         );
+    }
+
+    #[test]
+    fn an_id_reads_as_32_letters_and_digits() {
+        let mut bytes = [0; 16];
+        bytes[0] = 0xab;
+        bytes[15] = 7;
+        assert_eq!(Id(bytes).to_string(), "ab000000000000000000000000000007");
     }
 }

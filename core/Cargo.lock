@@ -569,7 +569,9 @@ dependencies = [
 name = "noeo-store"
 version = "0.0.0"
 dependencies = [
+ "getrandom",
  "grafeo",
+ "noeo-model",
  "noeo-rules",
 ]
 

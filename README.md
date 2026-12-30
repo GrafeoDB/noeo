@@ -19,7 +19,7 @@ browsing, explored as a graph, a timeline or search results, and shared with age
 
 ## What it does
 
-- **Sources in one graph**: agent sessions come first (starting with Claude Code), then notes, documents, meeting transcripts, mail, socials and browser history.
+- **Sources in one graph**: agent sessions come first, then notes, documents, meeting transcripts, mail, socials and browser history.
 - **Graph, timeline and search**: animated views that keep their layout as the data changes.
 - **Time travel**: a slider shows what was true on any date, or what noeo knew on it.
 - **Search by meaning**: semantic search, plus plain-language questions answered with links to the sources.
@@ -28,7 +28,7 @@ browsing, explored as a graph, a timeline or search results, and shared with age
 - **A schema people define**: Person, Organization, Project and the rest have set attributes, a place in the taxonomy and typed links, written in LinkML. It can be edited in the app or an IDE and extended with code. Models fill the schema; they never invent it.
 - **Taxonomy and ontology**: a strict tree (work, hobbies, family, friends and their branches) gives every item one home, and typed links connect across the tree.
 - **Decisions and principles**: decisions are recorded where they were made. noeo proposes principles from them, and only the owner confirms one.
-- **Agents that know when to ask**: an agent gets the branches shared with it over MCP, follows the principles there, acts where the answer is clear and asks where it isn't. A Claude Code hook enforces rules such as "ask before pushing to main".
+- **Agents that know when to ask**: an agent gets the branches shared with it over MCP, follows the principles there, acts where the answer is clear and asks where it isn't. A hook enforces rules such as "ask before pushing to main".
 - **Personality profile**: the Big Five, built slowly from public-domain IPIP questions. Private unless shared with a specific agent.
 
 ## Security

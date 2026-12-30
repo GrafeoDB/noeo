@@ -12,6 +12,8 @@ publish = false
 [workspace.dependencies]
 noeo-model = { path = "noeo-model", version = "0.0.0" }
 noeo-rules = { path = "noeo-rules", version = "0.0.0" }
+# Random numbers from the system itself. Comes with Grafeo already
+getrandom = "=0.4.4"
 # Without a query language, so no text can ever become a query
 grafeo = { version = "=0.6.3", default-features = false, features = ["wal", "grafeo-file", "encryption"] }
 
